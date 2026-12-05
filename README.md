@@ -30,7 +30,13 @@ Prérequis : un JDK, Maven (ou celui intégré à IntelliJ) et Tomcat 10.1 ou pl
    .\startup.bat
    ```
 
+## Déploiement sur Tomcat
 
+### Démarrage du serveur
+![Démarrage de Tomcat](captures/6.png)
+
+### Déploiement de l'application
+![Déploiement du war](captures/7.png)
 ## Architecture
 
 ```
@@ -47,6 +53,7 @@ CalculRest  ──►  Calculatrice
       │
       ▼
 Operation
+
 ```
 ## Tests Postman
 
